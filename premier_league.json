@@ -5,7 +5,7 @@
     "matchweek": 16,
     "team_count": 20,
     "source": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=true",
-    "checked_at": "2026-12-19T18:27:56.494980+00:00",
+    "checked_at": "2026-12-19T18:50:20.677624+00:00",
     "teams": [
         {
             "id": "3",
@@ -38,26 +38,11 @@
             "points": 31
         },
         {
-            "id": "14",
-            "name": "Liverpool",
-            "short_name": "Liverpool",
-            "abbr": "LIV",
-            "position": 3,
-            "played": 16,
-            "won": 8,
-            "drawn": 5,
-            "lost": 3,
-            "goals_for": 22,
-            "goals_against": 15,
-            "goal_difference": 7,
-            "points": 29
-        },
-        {
             "id": "36",
             "name": "Brighton and Hove Albion",
             "short_name": "Brighton",
             "abbr": "BHA",
-            "position": 4,
+            "position": 3,
             "played": 15,
             "won": 8,
             "drawn": 3,
@@ -72,7 +57,7 @@
             "name": "Leeds United",
             "short_name": "Leeds",
             "abbr": "LEE",
-            "position": 5,
+            "position": 4,
             "played": 16,
             "won": 7,
             "drawn": 6,
@@ -80,6 +65,21 @@
             "goals_for": 22,
             "goals_against": 12,
             "goal_difference": 10,
+            "points": 27
+        },
+        {
+            "id": "14",
+            "name": "Liverpool",
+            "short_name": "Liverpool",
+            "abbr": "LIV",
+            "position": 5,
+            "played": 16,
+            "won": 7,
+            "drawn": 6,
+            "lost": 3,
+            "goals_for": 22,
+            "goals_against": 16,
+            "goal_difference": 6,
             "points": 27
         },
         {
@@ -180,12 +180,12 @@
             "position": 12,
             "played": 16,
             "won": 5,
-            "drawn": 5,
-            "lost": 6,
-            "goals_for": 16,
+            "drawn": 6,
+            "lost": 5,
+            "goals_for": 17,
             "goals_against": 16,
-            "goal_difference": 0,
-            "points": 20
+            "goal_difference": 1,
+            "points": 21
         },
         {
             "id": "11",

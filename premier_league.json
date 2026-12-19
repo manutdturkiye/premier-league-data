@@ -5,7 +5,7 @@
     "matchweek": 16,
     "team_count": 20,
     "source": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=true",
-    "checked_at": "2026-12-19T18:54:04.547142+00:00",
+    "checked_at": "2026-12-19T19:03:35.003366+00:00",
     "teams": [
         {
             "id": "3",
